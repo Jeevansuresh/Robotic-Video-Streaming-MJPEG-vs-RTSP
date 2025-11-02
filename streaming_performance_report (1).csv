@@ -1,0 +1,13 @@
+Metric Category,Protocol,Value,Unit
+Latency,MJPEG Avg,0.1603013614813487,seconds
+Latency,MJPEG Max,1.5683348178863525,seconds
+Latency,RTSP Avg,0.11770417013683834,seconds
+Latency,RTSP Max,1.5963828563690186,seconds
+Throughput,MJPEG Avg FPS,6.532459318290807,frames/sec
+Throughput,MJPEG Total Frames,600,frames
+Throughput,RTSP Avg FPS,8.055215076176948,frames/sec
+Throughput,RTSP Total Frames,740,frames
+Resource Usage,MJPEG Avg CPU,9.123000000000001,percent
+Resource Usage,MJPEG Avg Memory,75.85066666666665,percent
+Resource Usage,RTSP Avg CPU,8.404864864864864,percent
+Resource Usage,RTSP Avg Memory,76.38675675675675,percent
