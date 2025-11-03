@@ -1,7 +1,8 @@
 # Streaming Project
 
-This project provides a comparison and dashboard for video streaming using MJPEG and RTSP protocols, with real-time metrics and performance monitoring.
+This project evaluates the performance of RTSP and MJPEG streaming protocols in real-time applications such as robotics, video conferencing, and surveillance. Metrics including frame rate (FPS), latency, CPU and Memory utilization, and Throughput FPS were analyze. Based on the findings, an adaptive switching model was proposed that dynamically selects between RTSP and MJPEG depending on available system resources and network bandwidth, ensuring optimal streaming efficiency and stability.
 
+The Github Repo provides a comparison and dashboard for video streaming using MJPEG and RTSP protocols, with real-time metrics and performance monitoring.
 ## Main Python Scripts
 
 - **mjpeg_streamer.py**: Streams MJPEG video from an IP camera or webcam, overlays real-time metrics, and serves a web dashboard via Flask.
